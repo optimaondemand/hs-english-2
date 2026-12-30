@@ -1,0 +1,1604 @@
+{
+ "module": "The Odyssey",
+ "look": {
+  "accent": "#9C4A1A",
+  "paper": "#F7F3EA",
+  "ink": "#173A4A",
+  "muted": "#566068"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-tell-me-o-muse.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Tell Me, O Muse",
+   "ftitle": "Tell Me, O Muse",
+   "activities": [
+    {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "musicians",
+       "label": "Fragment from a Black-Figure Amphora: Musicians.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "Greek, made in Attica, c. 530–520 BCE. An amphora is a tall storage jar. Cleveland Museum of Art, 1924.536. Open access image. It was made later than the age the poem describes, and the museum gives the two musicians no names."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson1-tell-me-o-muse/w1l1-lyre.png",
+       "label": "A lyre beside a row of marks that repeat, with the words sung aloud, set phrases, epithet, and listen for how.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-assembly-at-ithaca.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Assembly at Ithaca",
+   "ftitle": "The Assembly at Itha",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson2-the-assembly-at-ithaca/w1l2-ring.png",
+       "label": "A ring of stone seats. A staff stands in the middle. Around it: blame the suitors, blame Penelope, blame the people, a warning.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Writer’s Desk: Whole Sentences",
+   "ftitle": "Desk Whole Sentences",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson3-writers-desk/w1l3-fig.png",
+       "label": "One sentence from Book I: Telemachus saw her long before any one else did. Telemachus is marked as the subject and saw as the verb.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "ingenious",
+       "pos": "adjective",
+       "text": "Having great inventive skill and imagination."
+      },
+      {
+       "type": "word",
+       "label": "embolden",
+       "pos": "verb",
+       "text": "To foster boldness or courage in someone."
+      },
+      {
+       "type": "word",
+       "label": "pretext",
+       "pos": "noun",
+       "text": "A reason or excuse given to hide the real reason for something."
+      },
+      {
+       "type": "word",
+       "label": "convene",
+       "pos": "verb",
+       "text": "To call together formally; to assemble for an official or public purpose."
+      },
+      {
+       "type": "word",
+       "label": "aggrieved",
+       "pos": "adjective",
+       "text": "Feeling distress; treated wrongly."
+      },
+      {
+       "type": "word",
+       "label": "discernment",
+       "pos": "noun",
+       "text": "Keenness of insight and judgment."
+      },
+      {
+       "type": "word",
+       "label": "mentor",
+       "pos": "noun · from Greek",
+       "text": "A wise and trusted counselor or teacher."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-a-house-without-its-king.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "A House Without Its King",
+   "ftitle": "A House Without Its",
+   "activities": [
+    {
+     "name": "The House of Odysseus",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-house-without-its-king/view-gate.png",
+       "label": "The gate",
+       "short": "The gate"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-house-without-its-king/view-door.png",
+       "label": "The stranger at the door",
+       "short": "The stranger at th"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-house-without-its-king/view-spears.png",
+       "label": "The spear-stand",
+       "short": "The spear-stand"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-house-without-its-king/view-seat.png",
+       "label": "The guest’s seat",
+       "short": "The guest’s seat"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-house-without-its-king/view-bard.png",
+       "label": "The bard",
+       "short": "The bard"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-house-without-its-king/view-stair.png",
+       "label": "The stair",
+       "short": "The stair"
+      }
+     ],
+     "verify": [],
+     "folder": "The House of Ody"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-king-and-queen-of-sparta.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The King and Queen of Sparta",
+   "ftitle": "The King and Queen o",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-the-king-and-queen-of-sparta/w2l1-house.png",
+       "label": "A house front with two columns. On one side are gold, amber and silver; on the other, tears.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Who Got Home?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-the-king-and-queen-of-sparta/w2l1-proteus.png",
+       "label": "Six shapes Proteus takes, drawn around the words Hold him fast: a lion, a dragon, a leopard, a wild boar, running water, a tree.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Who Got Home"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-man-on-the-shore.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Man on the Shore",
+   "ftitle": "The Man on the Shore",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-man-on-the-shore/w2l2-sea.png",
+       "label": "A raft on waves, and beside it the words: an island, a raft, a storm, a stranger on the shore.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Raft",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-man-on-the-shore/w2l2-raft.png",
+       "label": "A drawing of a raft with five numbered parts: 1 the deck of logs, 2 the mast and yard arm, 3 the sail, 4 the rudder at the back, 5 the wicker fence round the edge.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "The Raft"
+    },
+    {
+     "name": "Read the Journey",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-man-on-the-shore/w2l2-map.png",
+       "label": "A drawing of two journeys. Odysseus: Troy, then years of wandering, then Calypso's island, then a raft and a storm, then Scheria. Telemachus: Ithaca, then Pylos, then Sparta.",
+       "short": "Drawing 1",
+       "caption": "A drawing of the order of two journeys, not a map of distances. The poem does not say where Calypso’s island or Scheria lies."
+      }
+     ],
+     "verify": [],
+     "folder": "Read the Journey"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Writer’s Desk: Joined Sentences",
+   "ftitle": "Desk Joined Sentence",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson3-writers-desk/w2l3-fig.png",
+       "label": "Two boxes. In the first pair, two equal boxes are joined by the word and. In the second, a smaller box that begins with when leans on a larger box.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "perfidy",
+       "pos": "noun",
+       "text": "Deliberate breach of faith; treachery."
+      },
+      {
+       "type": "word",
+       "label": "prevaricate",
+       "pos": "verb",
+       "text": "To speak or write evasively."
+      },
+      {
+       "type": "word",
+       "label": "transgress",
+       "pos": "verb",
+       "text": "To go beyond a limit; to act against a law or order."
+      },
+      {
+       "type": "word",
+       "label": "compassion",
+       "pos": "noun",
+       "text": "Deep awareness of another’s suffering with the wish to relieve it."
+      },
+      {
+       "type": "word",
+       "label": "implore",
+       "pos": "verb",
+       "text": "To appeal to someone in earnest; to beg for something urgently."
+      },
+      {
+       "type": "word",
+       "label": "disparaging",
+       "pos": "adjective",
+       "text": "Speaking of someone in a slighting or disrespectful way."
+      },
+      {
+       "type": "word",
+       "label": "nectar",
+       "pos": "noun · from Greek",
+       "text": "The drink of the gods; today also the sweet liquid in flowers that bees gather."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-three-welcomes.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Three Welcomes",
+   "ftitle": "Three Welcomes",
+   "activities": [
+    {
+     "name": "Nausicaa’s Shore",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-three-welcomes/view-olive.png",
+       "label": "The olive bushes",
+       "short": "The olive bushes"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-three-welcomes/view-pools.png",
+       "label": "The washing pools",
+       "short": "The washing pools"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-three-welcomes/view-girl.png",
+       "label": "The girl who stays",
+       "short": "The girl who stays"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-three-welcomes/view-maids.png",
+       "label": "The maids",
+       "short": "The maids"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-three-welcomes/view-gate.png",
+       "label": "The city gate",
+       "short": "The city gate"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-three-welcomes/view-grove.png",
+       "label": "The poplar grove",
+       "short": "The poplar grove"
+      }
+     ],
+     "verify": [],
+     "folder": "Nausicaa’s Shore"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-bard-in-the-hall.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Bard in the Hall",
+   "ftitle": "The Bard in the Hall",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson1-the-bard-in-the-hall/w3l1-hall.png",
+       "label": "A singer with a lyre in a hall, and listeners on two sides: the Phaeacians are delighted, the stranger covers his face.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-nobodys-cave.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Nobody’s Cave",
+   "ftitle": "Nobody’s Cave",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/w3l2-nest.png",
+       "label": "Three frames one inside another: the poet tells the poem, inside it the guest tells his tale to the king, and inside the tale the Cyclops speaks.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Cave of the Cyclops",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/view-yard.png",
+       "label": "The yard",
+       "short": "The yard"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/view-dairy.png",
+       "label": "The cheeses and the pens",
+       "short": "The cheeses and th"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/view-fire.png",
+       "label": "The fire",
+       "short": "The fire"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/view-stone.png",
+       "label": "The great stone",
+       "short": "The great stone"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/view-trunk.png",
+       "label": "The olive trunk",
+       "short": "The olive trunk"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-nobodys-cave/view-ram.png",
+       "label": "The ram",
+       "short": "The ram"
+      }
+     ],
+     "verify": [],
+     "folder": "The Cave of the"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Writer’s Desk: One Long Comparison",
+   "ftitle": "Desk One Long Compar",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson3-writers-desk/w3l3-fig.png",
+       "label": "The name Maron, then the words that rename him: son of Euanthes, set between commas.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "importunate",
+       "pos": "adjective",
+       "text": "Troublesomely urgent or persistent; pressingly asking."
+      },
+      {
+       "type": "word",
+       "label": "consummate",
+       "pos": "adjective",
+       "text": "Supremely skilled; complete or perfect in every respect."
+      },
+      {
+       "type": "word",
+       "label": "revile",
+       "pos": "verb",
+       "text": "To attack with scornful or abusive language."
+      },
+      {
+       "type": "word",
+       "label": "stratagem",
+       "pos": "noun",
+       "text": "A scheme used to reach a goal, as by deceiving someone."
+      },
+      {
+       "type": "word",
+       "label": "propriety",
+       "pos": "noun",
+       "text": "Conformity to accepted standards of behavior; the quality of being proper."
+      },
+      {
+       "type": "word",
+       "label": "equitably",
+       "pos": "adverb",
+       "text": "In a fair and just way."
+      },
+      {
+       "type": "word",
+       "label": "cyclopean",
+       "pos": "adjective · from Greek",
+       "text": "Very big; huge. Also, built in a rough style with massive stones of irregular shape."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-ulysses.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Ulysses",
+   "ftitle": "Ulysses",
+   "activities": [
+    {
+     "name": "The Whole Poem",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "tennyson",
+       "label": "Alphonse Legros, Alfred Lord Tennyson, drypoint (a kind of etching), c. 1857–1911.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "Cleveland Museum of Art, 1945.297. Open access image."
+      }
+     ],
+     "verify": [],
+     "folder": "The Whole Poem"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-bag-of-winds.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Bag of Winds",
+   "ftitle": "The Bag of Winds",
+   "activities": [
+    {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "circe",
+       "label": "Circe Giving Drink to the Companions of Ulysses.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "Antonio da Trento, after Parmigianino, chiaroscuro woodcut (a print from several carved blocks), 1540s. Cleveland Museum of Art, 1925.1220. Open access image. This is a much later artist’s picture of the scene in Book X."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson1-the-bag-of-winds/w4l1-sea.png",
+       "label": "A ship with a tied leather sack of winds; the west wind blows free and the men talk beside the sack while home shows far off.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-among-the-dead.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Among the Dead",
+   "ftitle": "Among the Dead",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson2-among-the-dead/w4l2-trench.png",
+       "label": "A trench dug in the ground with five figures waiting beside it: Elpenor, Teiresias, Anticlea, Agamemnon and Achilles.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Writer’s Desk: Parallel Lines",
+   "ftitle": "Desk Parallel Lines",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson3-writers-desk/w4l3-fig.png",
+       "label": "Three matching lines from Circe's maids in Book X: one spread a fair purple cloth over a seat, another brought tables of silver up to the seats, a third mixed some sweet wine with water.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "reconnoitre",
+       "pos": "verb",
+       "text": "To make a preliminary examination of an area."
+      },
+      {
+       "type": "word",
+       "label": "enchant",
+       "pos": "verb",
+       "text": "To cast a spell over; bewitch."
+      },
+      {
+       "type": "word",
+       "label": "intercede",
+       "pos": "verb",
+       "text": "To plead on another’s behalf."
+      },
+      {
+       "type": "word",
+       "label": "prowess",
+       "pos": "noun",
+       "text": "Exceptional strength, courage, or daring, especially in battle."
+      },
+      {
+       "type": "word",
+       "label": "forewarn",
+       "pos": "verb",
+       "text": "To warn in advance."
+      },
+      {
+       "type": "word",
+       "label": "prodigious",
+       "pos": "adjective",
+       "text": "Impressively great in size, force, or extent; enormous."
+      },
+      {
+       "type": "word",
+       "label": "siren",
+       "pos": "noun · from Greek",
+       "text": "A device that makes a loud, often wailing sound as a signal or warning."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-between-two-dangers.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Between Two Dangers",
+   "ftitle": "Between Two Dangers",
+   "activities": [
+    {
+     "name": "Through the Strait",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-between-two-dangers/view-wax.png",
+       "label": "The wheel of wax",
+       "short": "The wheel of wax"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-between-two-dangers/view-mast.png",
+       "label": "At the mast",
+       "short": "At the mast"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-between-two-dangers/view-rock.png",
+       "label": "The high rock",
+       "short": "The high rock"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-between-two-dangers/view-pool.png",
+       "label": "The whirlpool",
+       "short": "The whirlpool"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-between-two-dangers/view-island.png",
+       "label": "The sun-god’s island",
+       "short": "The sun-god’s isla"
+      }
+     ],
+     "verify": [],
+     "folder": "Through the Stra"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-a-stranger-in-his-own-country.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "A Stranger in His Own Country",
+   "ftitle": "A Stranger in His Ow",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/w5l1-fig.png",
+       "label": "A track from the harbor, past a cave, over a wooded mountain, to a swineherd's hut.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "What Athena Changes",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/w5l1-fig-2.png",
+       "label": "A drawn figure of a beggar with seven numbered parts: hair, skin, eyes, shirt, the hide over it, bag, and staff.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "What Athena Chan"
+    },
+    {
+     "name": "The Swineherd’s Farm",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/view-yard.png",
+       "label": "The yard",
+       "short": "The yard"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/view-gate.png",
+       "label": "The gate",
+       "short": "The gate"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/view-supper.png",
+       "label": "The supper",
+       "short": "The supper"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/view-bed.png",
+       "label": "The bed by the fire",
+       "short": "The bed by the fir"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-a-stranger-in-his-own-country/view-rock.png",
+       "label": "The overhanging rock",
+       "short": "The overhanging ro"
+      }
+     ],
+     "verify": [],
+     "folder": "The Swineherd’s"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-swineherds-story.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Swineherd’s Story",
+   "ftitle": "The Swineherd’s Stor",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson2-the-swineherds-story/w5l2-fig.png",
+       "label": "Two dashed paths, one from Sparta by way of Pylos and the sea, one by a fireside talk, both ending at the hut of the swineherd.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Writer’s Desk: Give Them a Voice",
+   "ftitle": "Desk Give Them a Voi",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson3-writers-desk/w5l3-fig.png",
+       "label": "A sentence of dialogue split into its parts: the speaker’s words inside quotation marks, a comma, and a tag naming who spoke.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "wiliness",
+       "pos": "noun",
+       "text": "Cunning; skill at tricks and schemes."
+      },
+      {
+       "type": "word",
+       "label": "plausible",
+       "pos": "adjective",
+       "text": "Persuasive or pleasing, especially in an effort to deceive."
+      },
+      {
+       "type": "word",
+       "label": "scruple",
+       "pos": "noun",
+       "text": "An uneasy feeling from conscience or principle that holds a person back."
+      },
+      {
+       "type": "word",
+       "label": "moderation",
+       "pos": "noun",
+       "text": "Keeping within reasonable limits, neither too much nor too little."
+      },
+      {
+       "type": "word",
+       "label": "obstinate",
+       "pos": "adjective",
+       "text": "Stubbornly holding to an opinion or a course of action."
+      },
+      {
+       "type": "word",
+       "label": "dearth",
+       "pos": "noun",
+       "text": "A scarce supply; a shortage of food."
+      },
+      {
+       "type": "word",
+       "label": "nostalgia",
+       "pos": "noun · from Greek",
+       "text": "A bittersweet longing for things, people or situations of the past; homesickness."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-what-the-listener-knows.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "What the Listener Knows",
+   "ftitle": "What the Listener Kn",
+   "activities": [
+    {
+     "name": "Dramatic Irony",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson4-what-the-listener-knows/w5l4-fig.png",
+       "label": "A line split in two. Above it, what the listener knows. Below it, what a speaker believes. The gap between the two is dramatic irony.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Dramatic Irony"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-father-and-son.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Father and Son",
+   "ftitle": "Father and Son",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson1-father-and-son/w6l1-know.png",
+       "label": "A hut with a fire. Inside, a father and a son. Outside the hut stand the swineherd, the queen and the suitors, who do not know.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-the-beggar-at-the-feast.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "The Beggar at the Feast",
+   "ftitle": "The Beggar at the Fe",
+   "activities": [
+    {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "servants",
+       "label": "Detail of Four Servants, part of Telemachus Leading Theoclymenus to Penelope from The Story of Odysseus.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "After a design by Jacob Jordaens, woven at the workshop of Jan van Leefdael, Brussels, about 1650. Art Institute of Chicago, 1890.8. Open access image. This tapestry is a much later artist’s picture of the scene in Book XVII."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson2-the-beggar-at-the-feast/w6l2-hall.png",
+       "label": "A hall seen from above: seats of the suitors in a ring, and a beggar's path going round from left to right, stopping at each seat.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Writer’s Desk: Slow the Scene",
+   "ftitle": "Desk Slow the Scene",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson3-writers-desk/w6l3-ribbon.png",
+       "label": "A strip of time in three parts: a short quick part, a long slow part where small actions are told one at a time, and a short quick part.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "marauder",
+       "pos": "noun",
+       "text": "A person who roves and raids in search of plunder."
+      },
+      {
+       "type": "word",
+       "label": "impunity",
+       "pos": "noun",
+       "text": "Freedom from punishment or harm."
+      },
+      {
+       "type": "word",
+       "label": "compunction",
+       "pos": "noun",
+       "text": "A strong uneasiness caused by a sense of guilt."
+      },
+      {
+       "type": "word",
+       "label": "insatiable",
+       "pos": "adjective",
+       "text": "Impossible to satisfy."
+      },
+      {
+       "type": "word",
+       "label": "incorrigible",
+       "pos": "adjective",
+       "text": "Impossible to correct or reform."
+      },
+      {
+       "type": "word",
+       "label": "heinous",
+       "pos": "adjective",
+       "text": "Very wicked; abominable."
+      },
+      {
+       "type": "word",
+       "label": "phantom",
+       "pos": "noun · from Greek",
+       "text": "Something that seems to be seen or sensed but is not really there; a ghost."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-hall-again.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Hall Again",
+   "ftitle": "The Hall Again",
+   "activities": [
+    {
+     "name": "The House, Seen by a Beggar",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-hall-again/view-door.png",
+       "label": "The door of the house",
+       "short": "The door of the ho"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-hall-again/view-hound.png",
+       "label": "The old dog",
+       "short": "The old dog"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-hall-again/view-threshold.png",
+       "label": "The threshold",
+       "short": "The threshold"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-hall-again/view-stool.png",
+       "label": "The table and the stool",
+       "short": "The table and the"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-hall-again/view-queen.png",
+       "label": "The queen by the post",
+       "short": "The queen by the p"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-hall-again/view-fire.png",
+       "label": "The fire at night",
+       "short": "The fire at night"
+      }
+     ],
+     "verify": [],
+     "folder": "The House, Seen"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-scar.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "The Scar",
+   "ftitle": "The Scar",
+   "activities": [
+    {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "scar",
+       "label": "Ulysses, Penelope and Euryclea.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "John Flaxman (English, 1755–1826), pen and ink drawing, undated. Art Institute of Chicago, 1919.2148a. Open access image. This is a much later artist’s picture of the scene in Book XIX."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-the-scar/w7l1-line.png",
+       "label": "A line: the fire, the test, the basin, a loop back many years, then signs.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-bow.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Bow",
+   "ftitle": "The Bow",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/w7l2-axes.png",
+       "label": "Twelve axes in a row with an arrow line through them.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Bow and the Hall",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/view-store.png",
+       "label": "The bow in the store-room",
+       "short": "The bow in the sto"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/view-pillar.png",
+       "label": "Penelope by the post",
+       "short": "Penelope by the po"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/view-axes.png",
+       "label": "The row of axes",
+       "short": "The row of axes"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/view-fire.png",
+       "label": "The fire in the court",
+       "short": "The fire in the co"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/view-yard.png",
+       "label": "Outside the gates",
+       "short": "Outside the gates"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-bow/view-seat.png",
+       "label": "The stranger’s stool",
+       "short": "The stranger’s sto"
+      }
+     ],
+     "verify": [],
+     "folder": "The Bow and the"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Writer’s Desk: Take a Side",
+   "ftitle": "Desk Take a Side",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson3-writers-desk/w7l3-scales.png",
+       "label": "A pair of scales: earned it on one side, can still repay on the other.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "plaintive",
+       "pos": "adjective",
+       "text": "Expressing sorrow; mournful or sad."
+      },
+      {
+       "type": "word",
+       "label": "requite",
+       "pos": "verb",
+       "text": "To give something back in return; also to take revenge for a wrong."
+      },
+      {
+       "type": "word",
+       "label": "intolerable",
+       "pos": "adjective",
+       "text": "Impossible to bear."
+      },
+      {
+       "type": "word",
+       "label": "gainsay",
+       "pos": "verb",
+       "text": "To deny, or to speak against."
+      },
+      {
+       "type": "word",
+       "label": "foreboding",
+       "pos": "noun",
+       "text": "A sense that something bad is coming."
+      },
+      {
+       "type": "word",
+       "label": "dishonour",
+       "pos": "verb",
+       "text": "To bring shame on; to treat with disrespect. American spelling: dishonor."
+      },
+      {
+       "type": "word",
+       "label": "nemesis",
+       "pos": "noun · from Greek",
+       "text": "A source of harm or ruin; also a punishment that is deserved. In Greek myth, Nemesis is the goddess who gives that punishment."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "p1-the-bards-workshop.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "The Bard’s Workshop",
+   "ftitle": "The Bard’s Workshop",
+   "activities": [
+    {
+     "name": "Three Parts",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:p1-the-bards-workshop/p1-arc.png",
+       "label": "A story in three parts: the beginning opens in the middle of an action, the middle rises to the point where the most is at risk, the end settles it",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Three Parts"
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 1 - The Bard’s Workshop"
+  },
+  {
+   "page": "w8-lesson1-the-hall-of-reckoning.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "The Hall of Reckoning",
+   "ftitle": "The Hall of Reckonin",
+   "activities": [
+    {
+     "name": "Troy and Ithaca",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-the-hall-of-reckoning/w8l1-pair.png",
+       "label": "A city wall with a closed gate and towers, seen from outside.",
+       "short": "Drawing 1"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-the-hall-of-reckoning/w8l1-pair-2.png",
+       "label": "A hall with a roof on posts, and tables set for eating.",
+       "short": "Drawing 2"
+      }
+     ],
+     "verify": [],
+     "folder": "Troy and Ithaca"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-the-olive-tree-bed.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Olive-Tree Bed",
+   "ftitle": "The Olive-Tree Bed",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-the-olive-tree-bed/w8l2-fig.png",
+       "label": "A path from a bed whose post is a cut olive trunk, past an orchard, to the gate of the town.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Bed and the Orchard",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-the-olive-tree-bed/view-order.png",
+       "label": "Penelope’s order",
+       "short": "Penelope’s order"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-the-olive-tree-bed/view-post.png",
+       "label": "The bed-post",
+       "short": "The bed-post"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-the-olive-tree-bed/view-vine.png",
+       "label": "The old man at the vine",
+       "short": "The old man at the"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-the-olive-tree-bed/view-garden.png",
+       "label": "The gardener",
+       "short": "The gardener"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-the-olive-tree-bed/view-trees.png",
+       "label": "The trees he was given",
+       "short": "The trees he was g"
+      }
+     ],
+     "verify": [],
+     "folder": "The Bed and the"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "vouchsafe",
+       "pos": "verb",
+       "text": "To give or grant something, as a favor from someone higher."
+      },
+      {
+       "type": "word",
+       "label": "vaunt",
+       "pos": "verb",
+       "text": "To boast; to praise yourself or your deeds loudly."
+      },
+      {
+       "type": "word",
+       "label": "covenant",
+       "pos": "noun",
+       "text": "A binding agreement."
+      },
+      {
+       "type": "word",
+       "label": "reproach",
+       "pos": "verb",
+       "text": "To express blame or disappointment toward someone."
+      },
+      {
+       "type": "word",
+       "label": "iniquity",
+       "pos": "noun",
+       "text": "Great injustice or wickedness."
+      },
+      {
+       "type": "word",
+       "label": "guiltless",
+       "pos": "adjective",
+       "text": "Free of guilt; innocent."
+      },
+      {
+       "type": "word",
+       "label": "odyssey",
+       "pos": "noun · from Greek",
+       "text": "A long, adventurous journey; also a search of the mind or spirit."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-why-the-story-is-still-told.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Why the Story Is Still Told",
+   "ftitle": "Why the Story Is Sti",
+   "activities": [
+    {
+     "name": "Outside Troy",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/w9l1-draw.png",
+       "label": "A drawn city wall with two towers and a shut gate",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Outside Troy"
+    },
+    {
+     "name": "Inside the hall",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/w9l1-draw-2.png",
+       "label": "A drawn row of four storage jars, the last one almost empty",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Inside the hall"
+    },
+    {
+     "name": "The Whole Journey",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-ismarus.png",
+       "label": "1. Ismarus, city of the Cicons",
+       "short": "Ismarus, city of t"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-cyclops.png",
+       "label": "2. The Cyclops’s cave",
+       "short": "The Cyclops’s cave"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-aeolus.png",
+       "label": "3. The island of Aeolus",
+       "short": "The island of Aeol"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-circe.png",
+       "label": "4. Circe’s house",
+       "short": "Circe’s house"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-dead.png",
+       "label": "5. The house of the dead",
+       "short": "The house of the d"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-strait.png",
+       "label": "6. The strait of Scylla",
+       "short": "The strait of Scyl"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-sun.png",
+       "label": "7. The island of the Sun",
+       "short": "The island of the"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-ogygia.png",
+       "label": "8. Calypso’s island",
+       "short": "Calypso’s island"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-scheria.png",
+       "label": "9. The hall of the Phaeacians",
+       "short": "The hall of the Ph"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-farm.png",
+       "label": "10. Eumaeus’s hut",
+       "short": "Eumaeus’s hut"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-hall.png",
+       "label": "11. The hall in Ithaca",
+       "short": "The hall in Ithaca"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-bed.png",
+       "label": "12. The bed built round the olive",
+       "short": "The bed built roun"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-why-the-story-is-still-told/view-orchard.png",
+       "label": "13. The orchard of Laertes",
+       "short": "The orchard of Lae"
+      }
+     ],
+     "verify": [],
+     "folder": "The Whole Journe"
+    }
+   ]
+  },
+  {
+   "page": "p2-the-telling.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "The Telling",
+   "ftitle": "The Telling",
+   "activities": [
+    {
+     "name": "Weight and Pause",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:p2-the-telling/p2-demo.png",
+       "label": "A marked line: two words carry weight and there is a pause before the last part",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Weight and Pause"
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 2 - The Telling"
+  }
+ ]
+}
