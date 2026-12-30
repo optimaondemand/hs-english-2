@@ -352,6 +352,21 @@
    "ftitle": "Three Welcomes",
    "activities": [
     {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "naus",
+       "label": "Ulysses Following the Car of Nausicaa.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "James Parker, after a design by John Flaxman, engraving, 1805. Rijksmuseum, RP-P-1975-75-52. Public domain image. This is a much later artist’s picture of the scene in Book VI."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
+    {
      "name": "Nausicaa’s Shore",
      "cards": [
       {
@@ -761,6 +776,21 @@
    "title": "A Stranger in His Own Country",
    "ftitle": "A Stranger in His Ow",
    "activities": [
+    {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "eumpic",
+       "label": "Ulysses Conversing with Eumaeus.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "James Parker, after a design by John Flaxman, engraving, 1805. Rijksmuseum, RP-P-1975-75-64. Public domain image. This is a much later artist’s picture of the scene in Book XIV."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
     {
      "name": "Opening",
      "cards": [
@@ -1356,6 +1386,21 @@
    "ftitle": "The Olive-Tree Bed",
    "activities": [
     {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "meeting",
+       "label": "The Meeting of Ulysses and Penelope.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "Francesco Bartolozzi, after J. F. Rigaud, print, London, 1788. Rijksmuseum, RP-P-OB-34.223. Public domain image. This is a much later artist’s picture of the scene in Book XXIII."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
+    {
      "name": "Opening",
      "cards": [
       {
@@ -1463,6 +1508,21 @@
    "title": "Why the Story Is Still Told",
    "ftitle": "Why the Story Is Sti",
    "activities": [
+    {
+     "name": "Look Closely",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "bowpic",
+       "label": "Penelope, Weeping over the Bow of Ulysses.",
+       "short": "Picture 1",
+       "alt": "",
+       "caption": "Jean-Marie Delattre, after a painting by Angelica Kauffman, colour print, London, 1779. Rijksmuseum, RP-P-OB-63.817. Public domain image. The print was made many centuries after the poem."
+      }
+     ],
+     "verify": [],
+     "folder": "Look Closely"
+    },
     {
      "name": "Outside Troy",
      "cards": [
