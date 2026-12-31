@@ -1,0 +1,1299 @@
+{
+ "version": 1,
+ "module": "Oedipus the King",
+ "made": "2026-12-30",
+ "lessons": [
+  {
+   "page": "w1-lesson1-a-story-everyone-knew.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "A Story Everyone Knew",
+   "folder": "Week 1/Lesson 1 - A Story Everyone Kne",
+   "combined": {
+    "path": "Week 1/Lesson 1 - A Story Everyone Kne/Lesson 1 - all cards.pdf",
+    "bytes": 117318
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - A Story Everyone Kne/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - A Story Everyone Kne/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three steps: a festival in Athens; a story the audience already knew; the question, how is it told.",
+     "bytes": 47212
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Story Everyone Kne/Finish the Plan/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - A Story Everyone Kne/Finish the Plan/01 - Drawing 1.jpg",
+     "activity": "Finish the Plan",
+     "label": "A theater seen from above. At the top, a building with a door, marked A. On each side, a path running in, marked B. In the middle, a round floor, marked C. Around the front, curved rows of seats on a slope, marked D.",
+     "bytes": 88342
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-kings-promise.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The King’s Promise",
+   "folder": "Week 1/Lesson 2 - The King's Promise",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The King's Promise/Lesson 2 - all cards.pdf",
+    "bytes": 86490
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The King's Promise/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The King's Promise/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Seven figures stand in a curve on the round floor, facing the palace door. They are the chorus: citizens who sing together.",
+     "bytes": 61528
+    },
+    {
+     "path": "Week 1/Lesson 2 - The King's Promise/What you hear/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The King's Promise/What you hear/01 - Drawing 1.jpg",
+     "activity": "What you hear",
+     "label": "Two boxes with a gap between them: the king means one thing, the audience hears another. The gap is called dramatic irony.",
+     "bytes": 42054
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Writer’s Desk: First Verdict",
+   "folder": "Week 1/Lesson 3 - Desk First Verdict",
+   "combined": {
+    "path": "Week 1/Lesson 3 - Desk First Verdict/Lesson 3 - all cards.pdf",
+    "bytes": 67025
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three marks: a subject and its verb agree; a semicolon joins two whole sentences; a colon sets up what follows.",
+     "bytes": 46866
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/01 - Word - venerable.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/01 - Word - venerable.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "venerable",
+     "bytes": 28416
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/02 - Word - beseech.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/02 - Word - beseech.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "beseech",
+     "bytes": 27545
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/03 - Word - succor.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/03 - Word - succor.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "succor",
+     "bytes": 27083
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/04 - Word - penance.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/04 - Word - penance.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "penance",
+     "bytes": 27117
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/05 - Word - recompense.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/05 - Word - recompense.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "recompense",
+     "bytes": 27574
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/06 - Word - defilement.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/06 - Word - defilement.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "defilement",
+     "bytes": 26839
+    },
+    {
+     "path": "Week 1/Lesson 3 - Desk First Verdict/Six Words and On/07 - Word - theater.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Desk First Verdict/Six Words and On/07 - Word - theater.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "theater",
+     "bytes": 29827
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-a-city-on-its-knees.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "A City on Its Knees",
+   "folder": "Week 1/Lesson 4 - A City on Its Knees",
+   "combined": {
+    "path": "Week 1/Lesson 4 - A City on Its Knees/Lesson 4 - all cards.pdf",
+    "bytes": 349095
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - A City on Its Knees/Before the Palac/01 - The altar.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - A City on Its Knees/Before the Palac/01 - The altar.jpg",
+     "activity": "Before the Palace",
+     "label": "The altar",
+     "bytes": 156716
+    },
+    {
+     "path": "Week 1/Lesson 4 - A City on Its Knees/Before the Palac/02 - The Priest's place.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - A City on Its Knees/Before the Palac/02 - The Priest's place.jpg",
+     "activity": "Before the Palace",
+     "label": "The Priest’s place",
+     "bytes": 93507
+    },
+    {
+     "path": "Week 1/Lesson 4 - A City on Its Knees/Before the Palac/03 - The palace doors.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - A City on Its Knees/Before the Palac/03 - The palace doors.jpg",
+     "activity": "Before the Palace",
+     "label": "The palace doors",
+     "bytes": 78849
+    },
+    {
+     "path": "Week 1/Lesson 4 - A City on Its Knees/Before the Palac/04 - The road from Delp.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - A City on Its Knees/Before the Palac/04 - The road from Delp.jpg",
+     "activity": "Before the Palace",
+     "label": "The road from Delphi",
+     "bytes": 73024
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-blind-man-who-sees.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Blind Man Who Sees",
+   "folder": "Week 2/Lesson 1 - The Blind Man Who Se",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The Blind Man Who Se/Lesson 1 - all cards.pdf",
+    "bytes": 60240
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The Blind Man Who Se/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Blind Man Who Se/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three rows: the king, who sends for a seer; the seer, who is blind; the Chorus, who will ask for proof.",
+     "bytes": 43986
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Blind Man Who Se/The Chorus Weigh/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Blind Man Who Se/The Chorus Weigh/01 - Drawing 1.jpg",
+     "activity": "The Chorus Weighs It",
+     "label": "A balance. One pan is marked: what troubles the Chorus. The other is marked: what holds the Chorus back.",
+     "bytes": 33744
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-monkeys-paw.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Monkey’s Paw",
+   "folder": "Week 2/Lesson 2 - The Monkey's Paw",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Monkey's Paw/Lesson 2 - all cards.pdf",
+    "bytes": 47541
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Monkey's Paw/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Monkey's Paw/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three marks in a row: a warning, a wish, a knock.",
+     "bytes": 33350
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Monkey's Paw/The Order of the/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Monkey's Paw/The Order of the/01 - Drawing 1.jpg",
+     "activity": "The Order of the Story",
+     "label": "A line of time with three parts: the first night, the next day, and a later night.",
+     "bytes": 30880
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Writer’s Desk: Evidence, Fairly",
+   "folder": "Week 2/Lesson 3 - Desk Evidence, Fairl",
+   "combined": {
+    "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Lesson 3 - all cards.pdf",
+    "bytes": 71458
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "A quotation being fitted into a sentence: lead-in, the quoted words, the citation.",
+     "bytes": 51912
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/01 - Word - augury.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/01 - Word - augury.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "augury",
+     "bytes": 27944
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/02 - Word - choler.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/02 - Word - choler.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "choler",
+     "bytes": 26529
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/03 - Word - taciturnity.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/03 - Word - taciturnity.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "taciturnity",
+     "bytes": 27125
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/04 - Word - chastisement.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/04 - Word - chastisement.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "chastisement",
+     "bytes": 27740
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/05 - Word - talisman.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/05 - Word - talisman.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "talisman",
+     "bytes": 27673
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/06 - Word - credulity.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/06 - Word - credulity.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "credulity",
+     "bytes": 26891
+    },
+    {
+     "path": "Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/07 - Word - enigma.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Desk Evidence, Fairl/Six Words and On/07 - Word - enigma.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "enigma",
+     "bytes": 29811
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-warning.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "The Warning",
+   "folder": "Week 2/Lesson 4 - The Warning",
+   "combined": {
+    "path": "Week 2/Lesson 4 - The Warning/Lesson 4 - all cards.pdf",
+    "bytes": 321879
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - The Warning/Two Paths/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Warning/Two Paths/01 - Drawing 1.jpg",
+     "activity": "Two Paths",
+     "label": "A path forks after a warning. One branch is marked: it can change something. The other is marked: it only shows character.",
+     "bytes": 42590
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Warning/The Whites' Parl/01 - The fire.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Warning/The Whites' Parl/01 - The fire.jpg",
+     "activity": "The Whites’ Parlour",
+     "label": "The fire",
+     "bytes": 73978
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Warning/The Whites' Parl/02 - The chessboard.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Warning/The Whites' Parl/02 - The chessboard.jpg",
+     "activity": "The Whites’ Parlour",
+     "label": "The chessboard",
+     "bytes": 85952
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Warning/The Whites' Parl/03 - The sideboard.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Warning/The Whites' Parl/03 - The sideboard.jpg",
+     "activity": "The Whites’ Parlour",
+     "label": "The sideboard",
+     "bytes": 73550
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Warning/The Whites' Parl/04 - The window.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Warning/The Whites' Parl/04 - The window.jpg",
+     "activity": "The Whites’ Parlour",
+     "label": "The window",
+     "bytes": 67002
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Warning/The Whites' Parl/05 - The door.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Warning/The Whites' Parl/05 - The door.jpg",
+     "activity": "The Whites’ Parlour",
+     "label": "The door",
+     "bytes": 66226
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-reasonable-man.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Reasonable Man",
+   "folder": "Week 3/Lesson 1 - The Reasonable Man",
+   "combined": {
+    "path": "Week 3/Lesson 1 - The Reasonable Man/Lesson 1 - all cards.pdf",
+    "bytes": 51317
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - The Reasonable Man/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - The Reasonable Man/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three rows. Claim: what a speaker says is true. Reasons: why a listener should believe it. Appeal: what in the listener it reaches for.",
+     "bytes": 51405
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-three-roads.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Three Roads",
+   "folder": "Week 3/Lesson 2 - Three Roads",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Three Roads/Lesson 2 - all cards.pdf",
+    "bytes": 571232
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Two rows. What is said: words meant to calm. What is heard: a detail that troubles.",
+     "bytes": 50192
+    },
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Read the Drawing/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Read the Drawing/01 - Drawing 1.jpg",
+     "activity": "Read the Drawing",
+     "label": "A drawing of three roads meeting at a marker stone. One road is labelled from Delphi, one from Daulis, and one, drawn dashed, toward Thebes.",
+     "bytes": 60934
+    },
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Where Three Road/01 - The road from Delp.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Where Three Road/01 - The road from Delp.jpg",
+     "activity": "Where Three Roads Meet",
+     "label": "The road from Delphi",
+     "bytes": 101167
+    },
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Where Three Road/02 - The road from Daul.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Where Three Road/02 - The road from Daul.jpg",
+     "activity": "Where Three Roads Meet",
+     "label": "The road from Daulis",
+     "bytes": 71881
+    },
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Where Three Road/03 - The road to Thebes.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Where Three Road/03 - The road to Thebes.jpg",
+     "activity": "Where Three Roads Meet",
+     "label": "The road to Thebes",
+     "bytes": 80513
+    },
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Where Three Road/04 - The car.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Where Three Road/04 - The car.jpg",
+     "activity": "Where Three Roads Meet",
+     "label": "The car",
+     "bytes": 145346
+    },
+    {
+     "path": "Week 3/Lesson 2 - Three Roads/Where Three Road/05 - The herald's place.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Three Roads/Where Three Road/05 - The herald's place.jpg",
+     "activity": "Where Three Roads Meet",
+     "label": "The herald’s place",
+     "bytes": 168804
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Writer’s Desk: Say It Faithfully, Then Weigh It",
+   "folder": "Week 3/Lesson 3 - Desk Say It Faithful",
+   "combined": {
+    "path": "Week 3/Lesson 3 - Desk Say It Faithful/Lesson 3 - all cards.pdf",
+    "bytes": 67769
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three rows. Restate the speech in your own words. Weigh what it proves. Weigh what it does not prove.",
+     "bytes": 46746
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/01 - Word - petulance.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/01 - Word - petulance.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "petulance",
+     "bytes": 26802
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/02 - Word - intrigue.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/02 - Word - intrigue.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "intrigue",
+     "bytes": 26440
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/03 - Word - stealthy.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/03 - Word - stealthy.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "stealthy",
+     "bytes": 29257
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/04 - Word - probity.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/04 - Word - probity.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "probity",
+     "bytes": 26365
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/05 - Word - presentiment.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/05 - Word - presentiment.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "presentiment",
+     "bytes": 26108
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/06 - Word - insolence.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/06 - Word - insolence.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "insolence",
+     "bytes": 26486
+    },
+    {
+     "path": "Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/07 - Word - dilemma.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - Desk Say It Faithful/Six Words and On/07 - Word - dilemma.jpg",
+     "activity": "Six Words and One Loanword",
+     "label": "dilemma",
+     "bytes": 30777
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-good-news-that-isnt.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Good News That Isn’t",
+   "folder": "Week 4/Lesson 1 - Good News That Isn't",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Good News That Isn't/Lesson 1 - all cards.pdf",
+    "bytes": 59302
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Good News That Isn't/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Good News That Isn't/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "A road from Corinth to Thebes with three pieces of news along it: a king has died, a fear seems to lift, and a new question opens.",
+     "bytes": 59373
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-herdsman.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Herdsman",
+   "folder": "Week 4/Lesson 2 - The Herdsman",
+   "combined": {
+    "path": "Week 4/Lesson 2 - The Herdsman/Lesson 2 - all cards.pdf",
+    "bytes": 64411
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - The Herdsman/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Herdsman/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Four steps of a questioning: the old man is brought in, he holds back, he is pressed, he tells.",
+     "bytes": 64495
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Writer’s Desk: The Strongest Case Against You",
+   "folder": "Week 4/Lesson 3 - Desk The Strongest C",
+   "combined": {
+    "path": "Week 4/Lesson 3 - Desk The Strongest C/Lesson 3 - all cards.pdf",
+    "bytes": 73818
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three steps of an honest argument: grant what is true on the other side, turn with a word such as still, keep your claim.",
+     "bytes": 53938
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/01 - Word - overwrought.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/01 - Word - overwrought.jpg",
+     "activity": "Six Words",
+     "label": "overwrought",
+     "bytes": 28385
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/02 - Word - foreknowledge.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/02 - Word - foreknowledge.jpg",
+     "activity": "Six Words",
+     "label": "foreknowledge",
+     "bytes": 25542
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/03 - Word - malady.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/03 - Word - malady.jpg",
+     "activity": "Six Words",
+     "label": "malady",
+     "bytes": 25192
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/04 - Word - aspect.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/04 - Word - aspect.jpg",
+     "activity": "Six Words",
+     "label": "aspect",
+     "bytes": 25236
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/05 - Word - perilous.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/05 - Word - perilous.jpg",
+     "activity": "Six Words",
+     "label": "perilous",
+     "bytes": 25966
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/06 - Word - desolate.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/06 - Word - desolate.jpg",
+     "activity": "Six Words",
+     "label": "desolate",
+     "bytes": 26191
+    },
+    {
+     "path": "Week 4/Lesson 3 - Desk The Strongest C/Six Words/07 - Word - catastrophe.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Desk The Strongest C/Six Words/07 - Word - catastrophe.jpg",
+     "activity": "Six Words",
+     "label": "catastrophe",
+     "bytes": 28558
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-mountain.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Mountain",
+   "folder": "Week 4/Lesson 4 - The Mountain",
+   "combined": {
+    "path": "Week 4/Lesson 4 - The Mountain/Lesson 4 - all cards.pdf",
+    "bytes": 615545
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - The Mountain/Judge by What/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Mountain/Judge by What/01 - Drawing 1.jpg",
+     "activity": "Judge by What?",
+     "label": "A drawn pair of scales: one pan reads what he meant, the other what he did.",
+     "bytes": 39245
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Mountain/Mount Cithaeron/01 - The summer pasture.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Mountain/Mount Cithaeron/01 - The summer pasture.jpg",
+     "activity": "Mount Cithaeron",
+     "label": "The summer pasture",
+     "bytes": 148114
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Mountain/Mount Cithaeron/02 - The Corinthian's f.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Mountain/Mount Cithaeron/02 - The Corinthian's f.jpg",
+     "activity": "Mount Cithaeron",
+     "label": "The Corinthian’s flock",
+     "bytes": 164595
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Mountain/Mount Cithaeron/03 - The Theban's flock.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Mountain/Mount Cithaeron/03 - The Theban's flock.jpg",
+     "activity": "Mount Cithaeron",
+     "label": "The Theban’s flock",
+     "bytes": 159827
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Mountain/Mount Cithaeron/04 - Where the child ch.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Mountain/Mount Cithaeron/04 - Where the child ch.jpg",
+     "activity": "Mount Cithaeron",
+     "label": "Where the child changed hands",
+     "bytes": 175376
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-what-the-messenger-tells.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "What the Messenger Tells",
+   "folder": "Week 5/Lesson 1 - What the Messenger T",
+   "combined": {
+    "path": "Week 5/Lesson 1 - What the Messenger T/Lesson 1 - all cards.pdf",
+    "bytes": 40577
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - What the Messenger T/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - What the Messenger T/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "A house front with a door. Behind the door: events a witness reports. In front of the door: what the audience sees.",
+     "bytes": 40653
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-last-scene.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Last Scene",
+   "folder": "Week 5/Lesson 2 - The Last Scene",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Last Scene/Lesson 2 - all cards.pdf",
+    "bytes": 35029
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Last Scene/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Last Scene/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three steps: Creon gives orders, Oedipus asks, and the Chorus speaks the last lines to the audience.",
+     "bytes": 35113
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Writer’s Desk: In an Advocate’s Voice",
+   "folder": "Week 5/Lesson 3 - Desk In an Advocate'",
+   "combined": {
+    "path": "Week 5/Lesson 3 - Desk In an Advocate'/Lesson 3 - all cards.pdf",
+    "bytes": 56434
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Two sentences about the same moment: a loose one and a formal one.",
+     "bytes": 36390
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/01 - Word - calamity.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/01 - Word - calamity.jpg",
+     "activity": "Six Words",
+     "label": "calamity",
+     "bytes": 26915
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/02 - Word - respite.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/02 - Word - respite.jpg",
+     "activity": "Six Words",
+     "label": "respite",
+     "bytes": 24320
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/03 - Word - comprehend.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/03 - Word - comprehend.jpg",
+     "activity": "Six Words",
+     "label": "comprehend",
+     "bytes": 25953
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/04 - Word - revere.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/04 - Word - revere.jpg",
+     "activity": "Six Words",
+     "label": "revere",
+     "bytes": 26059
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/05 - Word - ordain.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/05 - Word - ordain.jpg",
+     "activity": "Six Words",
+     "label": "ordain",
+     "bytes": 26147
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/06 - Word - destitute.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/06 - Word - destitute.jpg",
+     "activity": "Six Words",
+     "label": "destitute",
+     "bytes": 27746
+    },
+    {
+     "path": "Week 5/Lesson 3 - Desk In an Advocate'/Six Words/07 - Word - crisis.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Desk In an Advocate'/Six Words/07 - Word - crisis.jpg",
+     "activity": "Six Words",
+     "label": "crisis",
+     "bytes": 29676
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-count-no-man-happy.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Count No Man Happy",
+   "folder": "Week 5/Lesson 4 - Count No Man Happy",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Count No Man Happy/Lesson 4 - all cards.pdf",
+    "bytes": 456705
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Count No Man Happy/Then and Now/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Count No Man Happy/Then and Now/01 - Drawing 1.jpg",
+     "activity": "Then and Now",
+     "label": "Two lines of the Chorus side by side. Then: the townsmen looked on his fame with envy. Now: he lies sunk in a sea of troubles.",
+     "bytes": 48644
+    },
+    {
+     "path": "Week 5/Lesson 4 - Count No Man Happy/The Theater of D/01 - The orchestra.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Count No Man Happy/The Theater of D/01 - The orchestra.jpg",
+     "activity": "The Theater of Dionysus",
+     "label": "The orchestra",
+     "bytes": 113523
+    },
+    {
+     "path": "Week 5/Lesson 4 - Count No Man Happy/The Theater of D/02 - The house doors.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Count No Man Happy/The Theater of D/02 - The house doors.jpg",
+     "activity": "The Theater of Dionysus",
+     "label": "The house doors",
+     "bytes": 73952
+    },
+    {
+     "path": "Week 5/Lesson 4 - Count No Man Happy/The Theater of D/03 - The messenger's pl.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Count No Man Happy/The Theater of D/03 - The messenger's pl.jpg",
+     "activity": "The Theater of Dionysus",
+     "label": "The messenger’s place",
+     "bytes": 141609
+    },
+    {
+     "path": "Week 5/Lesson 4 - Count No Man Happy/The Theater of D/04 - A seat on the hill.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Count No Man Happy/The Theater of D/04 - A seat on the hill.jpg",
+     "activity": "The Theater of Dionysus",
+     "label": "A seat on the hillside",
+     "bytes": 151778
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Writer’s Desk: One Source, One Claim",
+   "folder": "Week 6/Lesson 3 - Desk One Source, One",
+   "combined": {
+    "path": "Week 6/Lesson 3 - Desk One Source, One/Lesson 3 - all cards.pdf",
+    "bytes": 36068
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/01 - Word - malice.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/01 - Word - malice.jpg",
+     "activity": "Six Words",
+     "label": "malice",
+     "bytes": 25993
+    },
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/02 - Word - ascertain.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/02 - Word - ascertain.jpg",
+     "activity": "Six Words",
+     "label": "ascertain",
+     "bytes": 26102
+    },
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/03 - Word - adjudge.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/03 - Word - adjudge.jpg",
+     "activity": "Six Words",
+     "label": "adjudge",
+     "bytes": 25134
+    },
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/04 - Word - arraign.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/04 - Word - arraign.jpg",
+     "activity": "Six Words",
+     "label": "arraign",
+     "bytes": 25642
+    },
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/05 - Word - calumny.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/05 - Word - calumny.jpg",
+     "activity": "Six Words",
+     "label": "calumny",
+     "bytes": 26331
+    },
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/06 - Word - mitigate.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/06 - Word - mitigate.jpg",
+     "activity": "Six Words",
+     "label": "mitigate",
+     "bytes": 25421
+    },
+    {
+     "path": "Week 6/Lesson 3 - Desk One Source, One/Six Words/07 - Word - stigma.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - Desk One Source, One/Six Words/07 - Word - stigma.jpg",
+     "activity": "Six Words",
+     "label": "stigma",
+     "bytes": 28943
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-oracle.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Oracle",
+   "folder": "Week 6/Lesson 4 - The Oracle",
+   "combined": {
+    "path": "Week 6/Lesson 4 - The Oracle/Lesson 4 - all cards.pdf",
+    "bytes": 478284
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - The Oracle/Delphi/01 - The road up.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Oracle/Delphi/01 - The road up.jpg",
+     "activity": "Delphi",
+     "label": "The road up",
+     "bytes": 97395
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Oracle/Delphi/02 - The answer to Laiu.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Oracle/Delphi/02 - The answer to Laiu.jpg",
+     "activity": "Delphi",
+     "label": "The answer to Laius",
+     "bytes": 144751
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Oracle/Delphi/03 - The answer to Oedi.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Oracle/Delphi/03 - The answer to Oedi.jpg",
+     "activity": "Delphi",
+     "label": "The answer to Oedipus",
+     "bytes": 137136
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Oracle/Delphi/04 - The answer to Creo.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - The Oracle/Delphi/04 - The answer to Creo.jpg",
+     "activity": "Delphi",
+     "label": "The answer to Creon",
+     "bytes": 149632
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-wonders-are-many.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Wonders Are Many",
+   "folder": "Week 7/Lesson 1 - Wonders Are Many",
+   "combined": {
+    "path": "Week 7/Lesson 1 - Wonders Are Many/Lesson 1 - all cards.pdf",
+    "bytes": 650818
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - Wonders Are Many/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Wonders Are Many/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Two columns. What man can do: cross the sea, plough the earth, tame beasts, speak and govern. Where he is limited: death has no cure, and skill can turn to ill.",
+     "bytes": 57860
+    },
+    {
+     "path": "Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/01 - The sea.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/01 - The sea.jpg",
+     "activity": "The Ode’s Pictures",
+     "label": "The sea",
+     "bytes": 93439
+    },
+    {
+     "path": "Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/02 - The ploughed field.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/02 - The ploughed field.jpg",
+     "activity": "The Ode’s Pictures",
+     "label": "The ploughed field",
+     "bytes": 170381
+    },
+    {
+     "path": "Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/03 - The snare and the.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/03 - The snare and the.jpg",
+     "activity": "The Ode’s Pictures",
+     "label": "The snare and the net",
+     "bytes": 173340
+    },
+    {
+     "path": "Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/04 - The city.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/04 - The city.jpg",
+     "activity": "The Ode’s Pictures",
+     "label": "The city",
+     "bytes": 74645
+    },
+    {
+     "path": "Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/05 - The one thing with.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Wonders Are Many/The Ode's Pictur/05 - The one thing with.jpg",
+     "activity": "The Ode’s Pictures",
+     "label": "The one thing with no cure",
+     "bytes": 167061
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-quotation-that-earns-its-place.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Quotation That Earns Its Place",
+   "folder": "Week 7/Lesson 2 - The Quotation That E",
+   "combined": {
+    "path": "Week 7/Lesson 2 - The Quotation That E/Lesson 2 - all cards.pdf",
+    "bytes": 56488
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - The Quotation That E/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - The Quotation That E/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Three ways to use a source. Quotation: exact words, quotation marks, citation. Paraphrase: your words, about the same length, no marks, citation. Summary: your words, much shorter, no marks, citation.",
+     "bytes": 56563
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Writer’s Desk: One Full Argument",
+   "folder": "Week 7/Lesson 3 - Desk One Full Argume",
+   "combined": {
+    "path": "Week 7/Lesson 3 - Desk One Full Argume/Lesson 3 - all cards.pdf",
+    "bytes": 66535
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "Two moves: vary how sentences begin, and cut words that add nothing. Then build one argument in order.",
+     "bytes": 46162
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/01 - Word - wondrous.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/01 - Word - wondrous.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "wondrous",
+     "bytes": 30219
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/02 - Word - deities.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/02 - Word - deities.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "deities",
+     "bytes": 25474
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/03 - Word - infinite.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/03 - Word - infinite.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "infinite",
+     "bytes": 29411
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/04 - Word - counsel.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/04 - Word - counsel.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "counsel",
+     "bytes": 27990
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/05 - Word - provision.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/05 - Word - provision.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "provision",
+     "bytes": 27434
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/06 - Word - outcast.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/06 - Word - outcast.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "outcast",
+     "bytes": 27427
+    },
+    {
+     "path": "Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/07 - Word - anthem.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Desk One Full Argume/Six Words and On/07 - Word - anthem.jpg",
+     "activity": "Six Words and One From Greek",
+     "label": "anthem",
+     "bytes": 30112
+    }
+   ]
+  },
+  {
+   "page": "p1-the-advocates-brief.html",
+   "heading": "Project",
+   "title": "The Advocate’s Brief",
+   "folder": "Project/Lesson 1 - The Advocate's Brief",
+   "combined": {
+    "path": "Project/Lesson 1 - The Advocate's Brief/Project - all cards.pdf",
+    "bytes": 80516
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 1 - The Advocate's Brief/Verdict/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Advocate's Brief/Verdict/01 - Drawing 1.jpg",
+     "activity": "Verdict",
+     "label": "Three possible verdicts, each held up by a standard of judgment that looks at what was meant and at what was done",
+     "bytes": 40554
+    },
+    {
+     "path": "Project/Lesson 1 - The Advocate's Brief/Two Ways to Weig/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Advocate's Brief/Two Ways to Weig/01 - Drawing 1.jpg",
+     "activity": "Two Ways to Weigh a Deed",
+     "label": "A balance with two pans: one holds what he meant, the other holds what was done. Your standard says which weighs more, or how they combine.",
+     "bytes": 57633
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-sophocles-returns-to-the-case.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Sophocles Returns to the Case",
+   "folder": "Week 8/Lesson 1 - Sophocles Returns to",
+   "combined": {
+    "path": "Week 8/Lesson 1 - Sophocles Returns to/Lesson 1 - all cards.pdf",
+    "bytes": 718509
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Weak or Broken/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Weak or Broken/01 - Drawing 1.jpg",
+     "activity": "Weak or Broken?",
+     "label": "A bridge joins the evidence to the claim. The bridge is whole but thin.",
+     "bytes": 31124
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Weak or Broken/02 - Drawing 2.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Weak or Broken/02 - Drawing 2.jpg",
+     "activity": "Weak or Broken?",
+     "label": "A bridge from the evidence to the claim with a gap in the middle.",
+     "bytes": 30782
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/01 - The rock seat.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/01 - The rock seat.jpg",
+     "activity": "The Grove at Colonus",
+     "label": "The rock seat",
+     "bytes": 177467
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/02 - The grove's edge.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/02 - The grove's edge.jpg",
+     "activity": "The Grove at Colonus",
+     "label": "The grove’s edge",
+     "bytes": 235214
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/03 - The road.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/03 - The road.jpg",
+     "activity": "The Grove at Colonus",
+     "label": "The road",
+     "bytes": 206923
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/04 - Athens in view.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/The Grove at Col/04 - Athens in view.jpg",
+     "activity": "The Grove at Colonus",
+     "label": "Athens in view",
+     "bytes": 110375
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/01 - Word - renown.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/01 - Word - renown.jpg",
+     "activity": "Six Words",
+     "label": "renown",
+     "bytes": 26447
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/02 - Word - devout.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/02 - Word - devout.jpg",
+     "activity": "Six Words",
+     "label": "devout",
+     "bytes": 26564
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/03 - Word - villainy.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/03 - Word - villainy.jpg",
+     "activity": "Six Words",
+     "label": "villainy",
+     "bytes": 25757
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/04 - Word - retribution.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/04 - Word - retribution.jpg",
+     "activity": "Six Words",
+     "label": "retribution",
+     "bytes": 26133
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/05 - Word - dissent.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/05 - Word - dissent.jpg",
+     "activity": "Six Words",
+     "label": "dissent",
+     "bytes": 25240
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/06 - Word - invoke.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/06 - Word - invoke.jpg",
+     "activity": "Six Words",
+     "label": "invoke",
+     "bytes": 26112
+    },
+    {
+     "path": "Week 8/Lesson 1 - Sophocles Returns to/Six Words/07 - Word - dialogue.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Sophocles Returns to/Six Words/07 - Word - dialogue.jpg",
+     "activity": "Six Words",
+     "label": "dialogue",
+     "bytes": 29608
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-from-the-page-to-the-voice.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "From the Page to the Voice",
+   "folder": "Week 8/Lesson 2 - From the Page to the",
+   "combined": {
+    "path": "Week 8/Lesson 2 - From the Page to the/Lesson 2 - all cards.pdf",
+    "bytes": 46913
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - From the Page to the/Opening/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - From the Page to the/Opening/01 - Drawing 1.jpg",
+     "activity": "Opening",
+     "label": "A page you can turn back to, beside a voice that passes once.",
+     "bytes": 46940
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-the-verdict-and-the-city.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "The Verdict and the City",
+   "folder": "Week 9/Lesson 1 - The Verdict and the",
+   "combined": {
+    "path": "Week 9/Lesson 1 - The Verdict and the/Lesson 1 - all cards.pdf",
+    "bytes": 641456
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Fall/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Fall/01 - Drawing 1.jpg",
+     "activity": "The Fall",
+     "label": "A line that starts high at the plea, dips a little at the seer and the crossroads, and drops steeply to the herdsman and the last lines",
+     "bytes": 41191
+    },
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Last Questio/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Last Questio/01 - Drawing 1.jpg",
+     "activity": "The Last Question",
+     "label": "A balance with two pans: what he did, and what he knew",
+     "bytes": 32397
+    },
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Whole Case/01 - The altar.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Whole Case/01 - The altar.jpg",
+     "activity": "The Whole Case",
+     "label": "1. The altar",
+     "bytes": 162494
+    },
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Whole Case/02 - Where three roads.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Whole Case/02 - Where three roads.jpg",
+     "activity": "The Whole Case",
+     "label": "2. Where three roads meet",
+     "bytes": 150766
+    },
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Whole Case/03 - The mountain.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Whole Case/03 - The mountain.jpg",
+     "activity": "The Whole Case",
+     "label": "3. The mountain",
+     "bytes": 153599
+    },
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Whole Case/04 - The palace doors.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Whole Case/04 - The palace doors.jpg",
+     "activity": "The Whole Case",
+     "label": "4. The palace doors",
+     "bytes": 80743
+    },
+    {
+     "path": "Week 9/Lesson 1 - The Verdict and the/The Whole Case/05 - The road out of Th.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - The Verdict and the/The Whole Case/05 - The road out of Th.jpg",
+     "activity": "The Whole Case",
+     "label": "5. The road out of Thebes",
+     "bytes": 122682
+    }
+   ]
+  },
+  {
+   "page": "p2-the-closing-argument.html",
+   "heading": "Project",
+   "title": "The Closing Argument",
+   "folder": "Project/Lesson 2 - The Closing Argument",
+   "combined": {
+    "path": "Project/Lesson 2 - The Closing Argument/Project - all cards.pdf",
+    "bytes": 73565
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 2 - The Closing Argument/Keep What Lands/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - The Closing Argument/Keep What Lands/01 - Drawing 1.jpg",
+     "activity": "Keep What Lands",
+     "label": "From the whole brief to a closing: keep the verdict and standard, the strongest evidence, the answer to the other side, and the ask",
+     "bytes": 48751
+    },
+    {
+     "path": "Project/Lesson 2 - The Closing Argument/Weight and Pause/01 - Drawing 1.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - The Closing Argument/Weight and Pause/01 - Drawing 1.jpg",
+     "activity": "Weight and Pause",
+     "label": "A marked line: two words carry weight and there is a pause before the last part",
+     "bytes": 44361
+    }
+   ]
+  }
+ ]
+}

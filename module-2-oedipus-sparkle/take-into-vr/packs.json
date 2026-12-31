@@ -1,0 +1,1422 @@
+{
+ "module": "Oedipus the King",
+ "look": {
+  "accent": "#7A2233",
+  "paper": "#FBFAF7",
+  "ink": "#22303A",
+  "muted": "#4A5057"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-a-story-everyone-knew.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "A Story Everyone Knew",
+   "ftitle": "A Story Everyone Kne",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson1-a-story-everyone-knew/l1-known.png",
+       "label": "Three steps: a festival in Athens; a story the audience already knew; the question, how is it told.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Finish the Plan",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson1-a-story-everyone-knew/l1-plan.png",
+       "label": "A theater seen from above. At the top, a building with a door, marked A. On each side, a path running in, marked B. In the middle, a round floor, marked C. Around the front, curved rows of seats on a slope, marked D.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Finish the Plan"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-kings-promise.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The King’s Promise",
+   "ftitle": "The King’s Promise",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson2-the-kings-promise/l2-chor.png",
+       "label": "Seven figures stand in a curve on the round floor, facing the palace door. They are the chorus: citizens who sing together.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "What you hear",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson2-the-kings-promise/l2-irony.png",
+       "label": "Two boxes with a gap between them: the king means one thing, the audience hears another. The gap is called dramatic irony.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "What you hear"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Writer’s Desk: First Verdict",
+   "ftitle": "Desk First Verdict",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson3-writers-desk/l3-punct.png",
+       "label": "Three marks: a subject and its verb agree; a semicolon joins two whole sentences; a colon sets up what follows.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words and One Loanword",
+     "cards": [
+      {
+       "type": "word",
+       "label": "venerable",
+       "pos": "adjective",
+       "text": "Worthy of respect because of age, dignity, character, or position."
+      },
+      {
+       "type": "word",
+       "label": "beseech",
+       "pos": "verb",
+       "text": "To ask someone earnestly or urgently; to beg."
+      },
+      {
+       "type": "word",
+       "label": "succor",
+       "pos": "noun",
+       "text": "Help given in a time of distress; relief."
+      },
+      {
+       "type": "word",
+       "label": "penance",
+       "pos": "noun",
+       "text": "An act done to show sorrow for a wrong, or a punishment borne to make up for it."
+      },
+      {
+       "type": "word",
+       "label": "recompense",
+       "pos": "noun",
+       "text": "Payment or reward given in return for something."
+      },
+      {
+       "type": "word",
+       "label": "defilement",
+       "pos": "noun",
+       "text": "The state of being made unclean or unfit for sacred use."
+      },
+      {
+       "type": "word",
+       "label": "theater",
+       "pos": "noun · from Greek",
+       "text": "A building, room, or outdoor structure for the presentation of plays, films, or other dramatic performances."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words and On"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-a-city-on-its-knees.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "A City on Its Knees",
+   "ftitle": "A City on Its Knees",
+   "activities": [
+    {
+     "name": "Before the Palace",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-city-on-its-knees/view-altar.png",
+       "label": "The altar",
+       "short": "The altar"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-city-on-its-knees/view-priest.png",
+       "label": "The Priest’s place",
+       "short": "The Priest’s place"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-city-on-its-knees/view-doors.png",
+       "label": "The palace doors",
+       "short": "The palace doors"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-a-city-on-its-knees/view-road.png",
+       "label": "The road from Delphi",
+       "short": "The road from Delp"
+      }
+     ],
+     "verify": [],
+     "folder": "Before the Palac"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-blind-man-who-sees.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Blind Man Who Sees",
+   "ftitle": "The Blind Man Who Se",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-the-blind-man-who-sees/w2l1-stage.png",
+       "label": "Three rows: the king, who sends for a seer; the seer, who is blind; the Chorus, who will ask for proof.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Chorus Weighs It",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-the-blind-man-who-sees/w2l1-scale.png",
+       "label": "A balance. One pan is marked: what troubles the Chorus. The other is marked: what holds the Chorus back.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "The Chorus Weigh"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-monkeys-paw.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Monkey’s Paw",
+   "ftitle": "The Monkey’s Paw",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-monkeys-paw/w2l2-stage.png",
+       "label": "Three marks in a row: a warning, a wish, a knock.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Order of the Story",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-monkeys-paw/w2l2-road.png",
+       "label": "A line of time with three parts: the first night, the next day, and a later night.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "The Order of the"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Writer’s Desk: Evidence, Fairly",
+   "ftitle": "Desk Evidence, Fairl",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson3-writers-desk/w2l3-fig.png",
+       "label": "A quotation being fitted into a sentence: lead-in, the quoted words, the citation.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words and One Loanword",
+     "cards": [
+      {
+       "type": "word",
+       "label": "augury",
+       "pos": "noun",
+       "text": "The art of reading signs to learn what is coming; also, a sign of something to come."
+      },
+      {
+       "type": "word",
+       "label": "choler",
+       "pos": "noun",
+       "text": "Anger; irritability."
+      },
+      {
+       "type": "word",
+       "label": "taciturnity",
+       "pos": "noun",
+       "text": "A habit of saying very little; being untalkative."
+      },
+      {
+       "type": "word",
+       "label": "chastisement",
+       "pos": "noun",
+       "text": "Punishment for wrongdoing, or a severe rebuke."
+      },
+      {
+       "type": "word",
+       "label": "talisman",
+       "pos": "noun",
+       "text": "An object marked with magic signs, believed to give its owner magic power or protection."
+      },
+      {
+       "type": "word",
+       "label": "credulity",
+       "pos": "noun",
+       "text": "A habit of believing too readily."
+      },
+      {
+       "type": "word",
+       "label": "enigma",
+       "pos": "noun · from Greek",
+       "text": "Something puzzling or hard to explain; also a perplexing speech or text, a riddle."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words and On"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-warning.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "The Warning",
+   "ftitle": "The Warning",
+   "activities": [
+    {
+     "name": "Two Paths",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-warning/w2l4-fork.png",
+       "label": "A path forks after a warning. One branch is marked: it can change something. The other is marked: it only shows character.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Two Paths"
+    },
+    {
+     "name": "The Whites’ Parlour",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-warning/view-fire.png",
+       "label": "The fire",
+       "short": "The fire"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-warning/view-chess.png",
+       "label": "The chessboard",
+       "short": "The chessboard"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-warning/view-sideboard.png",
+       "label": "The sideboard",
+       "short": "The sideboard"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-warning/view-window.png",
+       "label": "The window",
+       "short": "The window"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-warning/view-door.png",
+       "label": "The door",
+       "short": "The door"
+      }
+     ],
+     "verify": [],
+     "folder": "The Whites’ Parl"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-reasonable-man.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Reasonable Man",
+   "ftitle": "The Reasonable Man",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson1-the-reasonable-man/w3l1-fig.png",
+       "label": "Three rows. Claim: what a speaker says is true. Reasons: why a listener should believe it. Appeal: what in the listener it reaches for.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-three-roads.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Three Roads",
+   "ftitle": "Three Roads",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/w3l2-fig.png",
+       "label": "Two rows. What is said: words meant to calm. What is heard: a detail that troubles.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Read the Drawing",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/w3l2-map.png",
+       "label": "A drawing of three roads meeting at a marker stone. One road is labelled from Delphi, one from Daulis, and one, drawn dashed, toward Thebes.",
+       "short": "Drawing 1",
+       "caption": "Where the roads meet, drawn from the queen’s words. Not to scale. A solid road is one she names. The dashed road is one she does not name."
+      }
+     ],
+     "verify": [],
+     "folder": "Read the Drawing"
+    },
+    {
+     "name": "Where Three Roads Meet",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/view-delphi.png",
+       "label": "The road from Delphi",
+       "short": "The road from Delp"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/view-daulis.png",
+       "label": "The road from Daulis",
+       "short": "The road from Daul"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/view-thebes.png",
+       "label": "The road to Thebes",
+       "short": "The road to Thebes"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/view-car.png",
+       "label": "The car",
+       "short": "The car"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-three-roads/view-herald.png",
+       "label": "The herald’s place",
+       "short": "The herald’s place"
+      }
+     ],
+     "verify": [],
+     "folder": "Where Three Road"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Writer’s Desk: Say It Faithfully, Then Weigh It",
+   "ftitle": "Desk Say It Faithful",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson3-writers-desk/w3l3-fig.png",
+       "label": "Three rows. Restate the speech in your own words. Weigh what it proves. Weigh what it does not prove.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words and One Loanword",
+     "cards": [
+      {
+       "type": "word",
+       "label": "petulance",
+       "pos": "noun",
+       "text": "A fit of unreasonable ill temper."
+      },
+      {
+       "type": "word",
+       "label": "intrigue",
+       "pos": "noun",
+       "text": "A secret or underhand scheme; a plot."
+      },
+      {
+       "type": "word",
+       "label": "stealthy",
+       "pos": "adjective",
+       "text": "Acting with quiet and secrecy meant to avoid notice."
+      },
+      {
+       "type": "word",
+       "label": "probity",
+       "pos": "noun",
+       "text": "Proven integrity; uprightness."
+      },
+      {
+       "type": "word",
+       "label": "presentiment",
+       "pos": "noun",
+       "text": "A sense that something is about to happen."
+      },
+      {
+       "type": "word",
+       "label": "insolence",
+       "pos": "noun",
+       "text": "Bold, rude disrespect; arrogance."
+      },
+      {
+       "type": "word",
+       "label": "dilemma",
+       "pos": "noun · from Greek",
+       "text": "A situation that forces a choice between options that seem equally bad."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words and On"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-good-news-that-isnt.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Good News That Isn’t",
+   "ftitle": "Good News That Isn’t",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson1-good-news-that-isnt/w4l1-road.png",
+       "label": "A road from Corinth to Thebes with three pieces of news along it: a king has died, a fear seems to lift, and a new question opens.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-herdsman.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Herdsman",
+   "ftitle": "The Herdsman",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson2-the-herdsman/w4l2-rows.png",
+       "label": "Four steps of a questioning: the old man is brought in, he holds back, he is pressed, he tells.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Writer’s Desk: The Strongest Case Against You",
+   "ftitle": "Desk The Strongest C",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson3-writers-desk/w4l3-turns.png",
+       "label": "Three steps of an honest argument: grant what is true on the other side, turn with a word such as still, keep your claim.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "overwrought",
+       "pos": "adjective",
+       "text": "Extremely nervous or excited; agitated."
+      },
+      {
+       "type": "word",
+       "label": "foreknowledge",
+       "pos": "noun",
+       "text": "Knowing something before it happens."
+      },
+      {
+       "type": "word",
+       "label": "malady",
+       "pos": "noun",
+       "text": "A disease or ailment."
+      },
+      {
+       "type": "word",
+       "label": "aspect",
+       "pos": "noun",
+       "text": "The look of someone or something."
+      },
+      {
+       "type": "word",
+       "label": "perilous",
+       "pos": "adjective",
+       "text": "Full of danger."
+      },
+      {
+       "type": "word",
+       "label": "desolate",
+       "pos": "adjective",
+       "text": "Feeling or showing deep sadness or loneliness."
+      },
+      {
+       "type": "word",
+       "label": "catastrophe",
+       "pos": "noun · from Greek",
+       "text": "A great, often sudden disaster. In drama, the final action of a tragedy."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-mountain.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Mountain",
+   "ftitle": "The Mountain",
+   "activities": [
+    {
+     "name": "Judge by What?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-mountain/w4l4-scales.png",
+       "label": "A drawn pair of scales: one pan reads what he meant, the other what he did.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Judge by What"
+    },
+    {
+     "name": "Mount Cithaeron",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-mountain/view-shelter.png",
+       "label": "The summer pasture",
+       "short": "The summer pasture"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-mountain/view-flock1.png",
+       "label": "The Corinthian’s flock",
+       "short": "The Corinthian’s f"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-mountain/view-flock2.png",
+       "label": "The Theban’s flock",
+       "short": "The Theban’s flock"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-mountain/view-hand.png",
+       "label": "Where the child changed hands",
+       "short": "Where the child ch"
+      }
+     ],
+     "verify": [],
+     "folder": "Mount Cithaeron"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-what-the-messenger-tells.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "What the Messenger Tells",
+   "ftitle": "What the Messenger T",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson1-what-the-messenger-tells/w5l1-fig.png",
+       "label": "A house front with a door. Behind the door: events a witness reports. In front of the door: what the audience sees.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-last-scene.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Last Scene",
+   "ftitle": "The Last Scene",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson2-the-last-scene/w5l2-fig.png",
+       "label": "Three steps: Creon gives orders, Oedipus asks, and the Chorus speaks the last lines to the audience.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Writer’s Desk: In an Advocate’s Voice",
+   "ftitle": "Desk In an Advocate’",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson3-writers-desk/w5l3-fig.png",
+       "label": "Two sentences about the same moment: a loose one and a formal one.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "calamity",
+       "pos": "noun",
+       "text": "An event that brings terrible loss, lasting distress, or severe affliction; a disaster."
+      },
+      {
+       "type": "word",
+       "label": "respite",
+       "pos": "noun",
+       "text": "A short period of rest or relief."
+      },
+      {
+       "type": "word",
+       "label": "comprehend",
+       "pos": "verb",
+       "text": "To take in the meaning, nature, or importance of; to grasp."
+      },
+      {
+       "type": "word",
+       "label": "revere",
+       "pos": "verb",
+       "text": "To regard with awe, deference, and devotion."
+      },
+      {
+       "type": "word",
+       "label": "ordain",
+       "pos": "verb",
+       "text": "To order or decree by virtue of superior authority."
+      },
+      {
+       "type": "word",
+       "label": "destitute",
+       "pos": "adjective",
+       "text": "Lacking resources or the means of living; utterly lacking."
+      },
+      {
+       "type": "word",
+       "label": "crisis",
+       "pos": "noun · from Greek",
+       "text": "A point in a story or drama when a conflict reaches its highest tension and must be resolved."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-count-no-man-happy.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Count No Man Happy",
+   "ftitle": "Count No Man Happy",
+   "activities": [
+    {
+     "name": "Then and Now",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson4-count-no-man-happy/w5l4-pair.png",
+       "label": "Two lines of the Chorus side by side. Then: the townsmen looked on his fame with envy. Now: he lies sunk in a sea of troubles.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Then and Now"
+    },
+    {
+     "name": "The Theater of Dionysus",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson4-count-no-man-happy/view-orchestra.png",
+       "label": "The orchestra",
+       "short": "The orchestra"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson4-count-no-man-happy/view-door.png",
+       "label": "The house doors",
+       "short": "The house doors"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson4-count-no-man-happy/view-messenger.png",
+       "label": "The messenger’s place",
+       "short": "The messenger’s pl"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w5-lesson4-count-no-man-happy/view-seat.png",
+       "label": "A seat on the hillside",
+       "short": "A seat on the hill"
+      }
+     ],
+     "verify": [],
+     "folder": "The Theater of D"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Writer’s Desk: One Source, One Claim",
+   "ftitle": "Desk One Source, One",
+   "activities": [
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "malice",
+       "pos": "noun",
+       "text": "A wish to harm others; in law, the intent to do wrong."
+      },
+      {
+       "type": "word",
+       "label": "ascertain",
+       "pos": "verb",
+       "text": "To find out for certain, by looking into it."
+      },
+      {
+       "type": "word",
+       "label": "adjudge",
+       "pos": "verb",
+       "text": "To decide or judge, as a court does."
+      },
+      {
+       "type": "word",
+       "label": "arraign",
+       "pos": "verb",
+       "text": "To accuse; to call a person to answer a charge."
+      },
+      {
+       "type": "word",
+       "label": "calumny",
+       "pos": "noun",
+       "text": "A false statement made to injure someone’s good name."
+      },
+      {
+       "type": "word",
+       "label": "mitigate",
+       "pos": "verb",
+       "text": "To make less severe."
+      },
+      {
+       "type": "word",
+       "label": "stigma",
+       "pos": "noun · from Greek",
+       "text": "A mark of disgrace or public disapproval joined to something or someone."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-oracle.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Oracle",
+   "ftitle": "The Oracle",
+   "activities": [
+    {
+     "name": "Delphi",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-oracle/view-road.png",
+       "label": "The road up",
+       "short": "The road up"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-oracle/view-tripod.png",
+       "label": "The answer to Laius",
+       "short": "The answer to Laiu"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-oracle/view-temple.png",
+       "label": "The answer to Oedipus",
+       "short": "The answer to Oedi"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w6-lesson4-the-oracle/view-bay.png",
+       "label": "The answer to Creon",
+       "short": "The answer to Creo"
+      }
+     ],
+     "verify": [],
+     "folder": "Delphi"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-wonders-are-many.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Wonders Are Many",
+   "ftitle": "Wonders Are Many",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-wonders-are-many/w7l1-two.png",
+       "label": "Two columns. What man can do: cross the sea, plough the earth, tame beasts, speak and govern. Where he is limited: death has no cure, and skill can turn to ill.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Ode’s Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-wonders-are-many/view-sea.png",
+       "label": "The sea",
+       "short": "The sea"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-wonders-are-many/view-plough.png",
+       "label": "The ploughed field",
+       "short": "The ploughed field"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-wonders-are-many/view-snare.png",
+       "label": "The snare and the net",
+       "short": "The snare and the"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-wonders-are-many/view-city.png",
+       "label": "The city",
+       "short": "The city"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson1-wonders-are-many/view-stone.png",
+       "label": "The one thing with no cure",
+       "short": "The one thing with"
+      }
+     ],
+     "verify": [],
+     "folder": "The Ode’s Pictur"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-quotation-that-earns-its-place.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Quotation That Earns Its Place",
+   "ftitle": "The Quotation That E",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson2-the-quotation-that-earns-its-place/w7l2-three.png",
+       "label": "Three ways to use a source. Quotation: exact words, quotation marks, citation. Paraphrase: your words, about the same length, no marks, citation. Summary: your words, much shorter, no marks, citation.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Writer’s Desk: One Full Argument",
+   "ftitle": "Desk One Full Argume",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w7-lesson3-writers-desk/w7l3-pick.png",
+       "label": "Two moves: vary how sentences begin, and cut words that add nothing. Then build one argument in order.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    },
+    {
+     "name": "Six Words and One From Greek",
+     "cards": [
+      {
+       "type": "word",
+       "label": "wondrous",
+       "pos": "adjective",
+       "text": "Remarkable or extraordinary; wonderful."
+      },
+      {
+       "type": "word",
+       "label": "deities",
+       "pos": "noun",
+       "text": "Gods or goddesses."
+      },
+      {
+       "type": "word",
+       "label": "infinite",
+       "pos": "adjective",
+       "text": "Without limit; extremely great."
+      },
+      {
+       "type": "word",
+       "label": "counsel",
+       "pos": "noun",
+       "text": "Advice, or the careful exchange of opinions before a decision."
+      },
+      {
+       "type": "word",
+       "label": "provision",
+       "pos": "noun",
+       "text": "A preparation made for something that may happen."
+      },
+      {
+       "type": "word",
+       "label": "outcast",
+       "pos": "noun",
+       "text": "A person shut out from a society."
+      },
+      {
+       "type": "word",
+       "label": "anthem",
+       "pos": "noun · from Greek",
+       "text": "A hymn expressing praise or loyalty."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words and On"
+    }
+   ]
+  },
+  {
+   "page": "p1-the-advocates-brief.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "The Advocate’s Brief",
+   "ftitle": "The Advocate’s Brief",
+   "activities": [
+    {
+     "name": "Verdict",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:p1-the-advocates-brief/p1-stage.png",
+       "label": "Three possible verdicts, each held up by a standard of judgment that looks at what was meant and at what was done",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Verdict"
+    },
+    {
+     "name": "Two Ways to Weigh a Deed",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:p1-the-advocates-brief/p1-scales.png",
+       "label": "A balance with two pans: one holds what he meant, the other holds what was done. Your standard says which weighs more, or how they combine.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Two Ways to Weig"
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 1 - The Advocate’s Brief"
+  },
+  {
+   "page": "w8-lesson1-sophocles-returns-to-the-case.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Sophocles Returns to the Case",
+   "ftitle": "Sophocles Returns to",
+   "activities": [
+    {
+     "name": "Weak or Broken?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-sophocles-returns-to-the-case/w8l1-bridge.png",
+       "label": "A bridge joins the evidence to the claim. The bridge is whole but thin.",
+       "short": "Drawing 1",
+       "caption": "Weak The link holds, but it cannot carry the whole claim. More of the same kind of evidence would help."
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-sophocles-returns-to-the-case/w8l1-bridge-2.png",
+       "label": "A bridge from the evidence to the claim with a gap in the middle.",
+       "short": "Drawing 2",
+       "caption": "Broken The reasoning never connects. Twice as much of the same evidence would not fix it."
+      }
+     ],
+     "verify": [],
+     "folder": "Weak or Broken"
+    },
+    {
+     "name": "The Grove at Colonus",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-sophocles-returns-to-the-case/view-seat.png",
+       "label": "The rock seat",
+       "short": "The rock seat"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-sophocles-returns-to-the-case/view-grove.png",
+       "label": "The grove’s edge",
+       "short": "The grove’s edge"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-sophocles-returns-to-the-case/view-road.png",
+       "label": "The road",
+       "short": "The road"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson1-sophocles-returns-to-the-case/view-athens.png",
+       "label": "Athens in view",
+       "short": "Athens in view"
+      }
+     ],
+     "verify": [],
+     "folder": "The Grove at Col"
+    },
+    {
+     "name": "Six Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "renown",
+       "pos": "noun",
+       "text": "Being widely known and praised; fame."
+      },
+      {
+       "type": "word",
+       "label": "devout",
+       "pos": "adjective",
+       "text": "Deeply religious and faithful to religious duties."
+      },
+      {
+       "type": "word",
+       "label": "villainy",
+       "pos": "noun",
+       "text": "Wicked conduct, or a wicked act."
+      },
+      {
+       "type": "word",
+       "label": "retribution",
+       "pos": "noun",
+       "text": "Punishment given in return for a wrong."
+      },
+      {
+       "type": "word",
+       "label": "dissent",
+       "pos": "verb",
+       "text": "To hold or state a different opinion; to disagree."
+      },
+      {
+       "type": "word",
+       "label": "invoke",
+       "pos": "verb",
+       "text": "To call on a higher power for help or support."
+      },
+      {
+       "type": "word",
+       "label": "dialogue",
+       "pos": "noun · from Greek",
+       "text": "A conversation between two or more people; the lines characters speak in a play."
+      }
+     ],
+     "verify": [],
+     "folder": "Six Words"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-from-the-page-to-the-voice.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "From the Page to the Voice",
+   "ftitle": "From the Page to the",
+   "activities": [
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w8-lesson2-from-the-page-to-the-voice/w8l2-pv.png",
+       "label": "A page you can turn back to, beside a voice that passes once.",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Opening"
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-the-verdict-and-the-city.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "The Verdict and the City",
+   "ftitle": "The Verdict and the",
+   "activities": [
+    {
+     "name": "The Fall",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/w9l1-fall.png",
+       "label": "A line that starts high at the plea, dips a little at the seer and the crossroads, and drops steeply to the herdsman and the last lines",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "The Fall"
+    },
+    {
+     "name": "The Last Question",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/w9l1-scale.png",
+       "label": "A balance with two pans: what he did, and what he knew",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "The Last Questio"
+    },
+    {
+     "name": "The Whole Case",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/view-altar.png",
+       "label": "1. The altar",
+       "short": "The altar"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/view-fork.png",
+       "label": "2. Where three roads meet",
+       "short": "Where three roads"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/view-mountain.png",
+       "label": "3. The mountain",
+       "short": "The mountain"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/view-doors.png",
+       "label": "4. The palace doors",
+       "short": "The palace doors"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w9-lesson1-the-verdict-and-the-city/view-gate.png",
+       "label": "5. The road out of Thebes",
+       "short": "The road out of Th"
+      }
+     ],
+     "verify": [],
+     "folder": "The Whole Case"
+    }
+   ]
+  },
+  {
+   "page": "p2-the-closing-argument.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "The Closing Argument",
+   "ftitle": "The Closing Argument",
+   "activities": [
+    {
+     "name": "Keep What Lands",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:p2-the-closing-argument/p2-funnel.png",
+       "label": "From the whole brief to a closing: keep the verdict and standard, the strongest evidence, the answer to the other side, and the ask",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Keep What Lands"
+    },
+    {
+     "name": "Weight and Pause",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:p2-the-closing-argument/p2-demo.png",
+       "label": "A marked line: two words carry weight and there is a pause before the last part",
+       "short": "Drawing 1"
+      }
+     ],
+     "verify": [],
+     "folder": "Weight and Pause"
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 2 - The Closing Argument"
+  }
+ ]
+}
